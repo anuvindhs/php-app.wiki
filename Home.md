@@ -607,3 +607,7 @@ You are encouraged to explore the following topics:
 (4) How to make this demo application more secure?
 
 (5) Use Kinesis Firehose to delivery your logs to S3, Elastic Search, or Splunk for further analysis, search, etc.
+
+
+
+Thanks to https://github.com/qyjohn for the web demo app 
